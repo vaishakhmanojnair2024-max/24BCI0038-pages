@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vaishakh Manoj Nair</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Epilogue:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo-link">
+        <img src="images/logo.png" alt="Logo" class="logo" />
+      </a>
+      <nav class="nav" id="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="certifications.html">Certifications</a></li>
+        </ul>
+      </nav>
+      <button class="burger" id="burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <span class="hero-badge">2nd Year · B.Tech CSE · VIT University</span>
+        <h1 class="hero-heading">
+          Hi, I'm<br />
+          <span class="hero-name">Vaishakh Manoj Nair</span>
+        </h1>
+        <p class="hero-desc">
+          A computer science student passionate about building things for the web.
+          Currently exploring HTML5, CSS, Javascript and everything that makes the internet work.
+        </p>
+        <div class="hero-actions">
+          <a href="projects.html" class="btn-primary">View Projects</a>
+          <a href="skills.html" class="btn-ghost">My Skills</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/vaishakhmanojnair2024-max" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+            <img src="images/github.png" alt="GitHub" />
+            GitHub
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+            <img src="images/linkedin.png" alt="LinkedIn" />
+            LinkedIn
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hc-row">
+            <span class="hc-label">Studying</span>
+            <span class="hc-value">B.Tech CSE </span>
+          </div>
+          <div class="hc-row">
+            <span class="hc-label">University</span>
+            <span class="hc-value">Vellore Institute of Technology</span>
+          </div>
+          <div class="hc-row">
+            <span class="hc-label">Year</span>
+            <span class="hc-value">2nd Year</span>
+          </div>
+          <div class="hc-row">
+            <span class="hc-label">Focus</span>
+            <span class="hc-value">Web Development</span>
+          </div>
+          <div class="hc-tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>Javascript</span>
+          </div>
+        </div>
+        <div class="hero-blob"></div>
+      </div>
+    </section>
+
+    <section class="nav-cards">
+      <div class="container">
+        <div class="nc-grid">
+          <a href="skills.html" class="nc-card">
+            <div class="nc-icon">⟨/⟩</div>
+            <h3>Skills</h3>
+            <p>HTML5, CSS3, and web fundamentals I've been learning .</p>
+            <span class="nc-arrow">→</span>
+          </a>
+          <a href="projects.html" class="nc-card">
+            <div class="nc-icon">◈</div>
+            <h3>Projects</h3>
+            <p>Hands-on projects built while learning core technologies.</p>
+            <span class="nc-arrow">→</span>
+          </a>
+          <a href="achievements.html" class="nc-card">
+            <div class="nc-icon">◎</div>
+            <h3>Achievements</h3>
+            <p>Milestones and highlights from my academic journey so far.</p>
+            <span class="nc-arrow">→</span>
+          </a>
+          <a href="certifications.html" class="nc-card">
+            <div class="nc-icon">◇</div>
+            <h3>Certifications</h3>
+            <p>Courses and credentials I've completed outside the classroom.</p>
+            <span class="nc-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="f-name">Vaishakh Manoj Nair</p>
+      <p class="f-sub">2nd Year B.Tech CSE · VIT Vellore </p>
+      <div class="f-links">
+        <a href="https://github.com/vaishakhmanojnair2024-max" target="_blank" rel="noopener">GitHub</a>
+        <span>·</span>
+        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <span>·</span>
+        <a href="mailto:vaishakh.manojnair2024@vitstudent.ac.in">vaishakh.manojnair2024@vitstudent.ac.in</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const burger = document.getElementById('burger');
+    const nav = document.getElementById('main-nav');
+    burger.addEventListener('click', () => {
+      nav.classList.toggle('open');
+      burger.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

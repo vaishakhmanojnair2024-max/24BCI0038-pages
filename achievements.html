@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Achievements | Vaishakh Manoj Nair</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Epilogue:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo-link">
+        <img src="images/logo.png" alt="Logo" class="logo" />
+      </a>
+      <nav class="nav" id="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="achievements.html" class="active">Achievements</a></li>
+          <li><a href="certifications.html">Certifications</a></li>
+        </ul>
+      </nav>
+      <button class="burger" id="burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-eyebrow">So far</span>
+        <h1 class="page-title">Achievements</h1>
+        <p class="page-desc">Highlights from my first two years as a CSE student at VIT University.</p>
+      </div>
+    </section>
+
+    <section class="achievements-section">
+      <div class="container">
+        <div class="ach-timeline">
+
+          <div class="ach-item">
+            <div class="ach-year">2024</div>
+            <div class="ach-card">
+              <span class="ach-cat">Academic</span>
+              <h3>Course - Data Science with Python</h3>
+              <p>Successfully completed a six-month course offered by Finalitics in the topic- Data Science with Python </p>
+            </div>
+          </div>
+
+          <div class="ach-item">
+            <div class="ach-year">2024</div>
+            <div class="ach-card">
+              <span class="ach-cat">Technical</span>
+              <h3>Hackathon - Where's the Flag</h3>
+              <p>Became second runners up in a Hackathon hosted by IEEE-CS named "Where's the Flag"</p>
+            </div>
+          </div>
+
+          <div class="ach-item">
+            <div class="ach-year">2025</div>
+            <div class="ach-card">
+              <span class="ach-cat">Academics</span>
+              <h3>Course - Java Basics</h3>
+              <p>Successfully completed a two-month course offered by G-Tec Computer Technologies in the topic- Java Basics</p>
+            </div>
+          </div>
+
+          <div class="ach-item">
+            <div class="ach-year">2026</div>
+            <div class="ach-card">
+              <span class="ach-cat">Internship</span>
+              <h3>Internship - Web Development</h3>
+              <p>Completed a two- month Intership offered by MyDailyWork remotely </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="f-name">Vaishakh Manoj Nair</p>
+      <p class="f-sub">2nd Year B.Tech CSE · VIT University, India</p>
+      <div class="f-links">
+        <a href="https://github.com/vaishakhmanojnair2024-max" target="_blank" rel="noopener">GitHub</a>
+        <span>·</span>
+        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <span>·</span>
+        <a href="mailto:vaishakh.manojnair2024@vitstudent.ac.in">vaishakh.manojnair2024@vitstudent.ac.in</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const burger = document.getElementById('burger');
+    const nav = document.getElementById('main-nav');
+    burger.addEventListener('click', () => {
+      nav.classList.toggle('open');
+      burger.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

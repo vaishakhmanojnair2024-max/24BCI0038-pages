@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Vaishakh Manoj Nair</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Epilogue:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo-link">
+        <img src="images/logo.png" alt="Logo" class="logo" />
+      </a>
+      <nav class="nav" id="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html" class="active">Projects</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="certifications.html">Certifications</a></li>
+        </ul>
+      </nav>
+      <button class="burger" id="burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-eyebrow">Things I've built</span>
+        <h1 class="page-title">Projects</h1>
+        <p class="page-desc">Projects I have built </p>
+      </div>
+    </section>
+
+    <section class="projects-section">
+      <div class="container">
+        <div class="project-list">
+
+          <div class="project-item">
+            <div class="pi-meta">
+              <span class="pi-num">01</span>
+              <div class="pi-tags">
+                <span>Python </span>
+                <span>Machine Learning</span>
+                <span>Computer Vision</span>
+              </div>
+            </div>
+            <div class="pi-body">
+              <h3>Emotion-Based Song Recommendation System </h3>
+              <p>
+                Developed a real-time emotion detection system using facial 
+                landmark mapping via webcam input.  
+                ●  Trained an ML model to classify emotions based on facial feature orientation.  
+                ●  Integrated user input (artist, genre) to dynamically generate emotion-aware YouTube search queries.  
+                ●  Automated browser-based music recommendations based on detected emotional state. 
+              </p>
+              
+            </div>
+          </div>
+
+          <div class="project-item">
+            <div class="pi-meta">
+              <span class="pi-num">02</span>
+              <div class="pi-tags">
+                <span>Electronics</span>
+                <span>Arduino</span>
+              </div>
+            </div>
+            <div class="pi-body">
+              <h3>Smart Password-Protected Door Lock System </h3>
+              <p>
+                ● Smart Password-Protected Door Lock System designed with AOI (AND-OR INVERT) logic, an attempt counter, and time-based access control. 
+                ● Enhances traditional Arduino-based door locks by integrating layered security logic, ensuring controlled entry based on password validation, access time, and limited attempts.  
+                ● The system is implemented using an Arduino Uno, keypad, LCD, servo motor, and buzzer, making it a low-cost yet effective embedded security solution  .
+              </p>
+              
+            </div>
+          </div>
+
+          <div class="project-item">
+            <div class="pi-meta">
+              <span class="pi-num">03</span>
+              <div class="pi-tags">
+                <span>HTML5</span>
+                <span>CSS</span>
+                <span>JAVASCRIPT</span>
+                <span>MONGODB</span>
+              </div>
+            </div>
+            <div class="pi-body">
+              <h3>Job Selection Page</h3>
+              <p>
+                The Job Selection System is a software application that matches candidates with suitable job roles based on their skills and qualifications. It filters and recommends relevant opportunities, improving the efficiency of the recruitment process. The system reduces manual effort while enabling faster and more accurate hiring decisions.
+              </p>
+              
+            </div>
+          </div>
+
+          <div class="project-item">
+            <div class="pi-meta">
+              <span class="pi-num">04</span>
+              <div class="pi-tags">
+                <span>CSS3</span>
+                <span>HTML5</span>
+                <span>Javascript</span>
+                <span>React JS</span>
+
+              </div>
+            </div>
+            <div class="pi-body">
+              <h3>Healthcare Information Management System</h3>
+              <p>
+                The Healthcare Information Management System (HIMS) is a web-based application designed to
+                efficiently store, manage, and retrieve patient healthcare information. Built using HTML5, CSS3,
+                and Vanilla JavaScript, HIMS provides a clean, role-based interface that brings structure and
+                accessibility to everyday healthcare workflows.
+              </p>
+              
+            </div>
+          </div>
+
+          <div class="project-item">
+            <div class="pi-meta">
+              <span class="pi-num">05</span>
+              <div class="pi-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JAVASCRIPT</span>
+                <span>MONGODB</span>
+              </div>
+            </div>
+            <div class="pi-body">
+              <h3>Quiz Maker / Taker</h3>
+              <p>
+                The Quiz Maker/Taker system is a software application that allows users to create, manage, and attempt quizzes in an interactive environment. It enables quiz creators to design questions while participants can take quizzes and receive instant results. The system simplifies assessment by providing an efficient and user-friendly way to evaluate knowledge
+              </p>
+              
+            </div>
+          </div>
+
+          
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="f-name">Vaishakh Manoj Nair</p>
+      <p class="f-sub">2nd Year B.Tech CSE · VIT University, India</p>
+      <div class="f-links">
+        <a href="https://github.com/vaishakhmanojnair2024-max" target="_blank" rel="noopener">GitHub</a>
+        <span>·</span>
+        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <span>·</span>
+        <a href="vaishakh.manojnair2024@vitstudent.ac.in">vaishakh.manojnair2024@vitstudent.ac.in</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const burger = document.getElementById('burger');
+    const nav = document.getElementById('main-nav');
+    burger.addEventListener('click', () => {
+      nav.classList.toggle('open');
+      burger.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
